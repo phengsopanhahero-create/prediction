@@ -1,0 +1,11 @@
+# FashionVision AI - backend (Python 3.12+)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pydantic-settings>=2.3
+supabase>=2.5
+pillow>=10.0
+numpy>=1.26
+ultralytics>=8.3     # YOLO detector (model/best.pt); pulls in torch
+pytest>=8.0
